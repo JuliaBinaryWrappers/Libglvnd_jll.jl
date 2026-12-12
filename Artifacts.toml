@@ -1,128 +1,128 @@
 [[Libglvnd]]
 arch = "aarch64"
-git-tree-sha1 = "3342c99d8652f5c47f03aafef2e6ba0885f60160"
+git-tree-sha1 = "b856af0f26dcefc3034743a5c4f78fd716171eb3"
 libc = "glibc"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "b109c0098d6e14c2f991fb09f2571fac4161990ff24256aa0de23a406d22b999"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "d7afd7fa01d5cc924f97497b54123985fd2913d4d3e05c0d17059bb1ba6e18e9"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.aarch64-linux-gnu.tar.gz"
 [[Libglvnd]]
 arch = "aarch64"
-git-tree-sha1 = "cc05beebc0ad7df120ce8bc03ef69804e7477261"
+git-tree-sha1 = "a8b367821c92d43e8e23e13cfa724a1ac3b22fb6"
 libc = "musl"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "41e64ac379ba8b9fcfa33ff95f7a9095fbd24a4b323b7e56b277b6f73401f559"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.aarch64-linux-musl.tar.gz"
+    sha256 = "48a44f573403125650b630eaba04332ee24e6f7352b8dd4db723ca8322ada665"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.aarch64-linux-musl.tar.gz"
 [[Libglvnd]]
 arch = "aarch64"
-git-tree-sha1 = "9e143f875beb748886161c3bc66b8404abccfa70"
+git-tree-sha1 = "6019f9cb5cbf174c02decd7a68ddeaf6df4afd41"
 os = "freebsd"
 
     [[Libglvnd.download]]
-    sha256 = "be3284fb678dfd74594a59cc153910e04b73972532e36164c48ada7cfdbe8f40"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "2291d8fb38299039b0cd1c7a98514f5c0e533de43836f741a0ed3af961ad813a"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.aarch64-unknown-freebsd.tar.gz"
 [[Libglvnd]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "8a3253f08d013cae28e27bc4a9334f564c0e890e"
+git-tree-sha1 = "15b5c4599b5a4536e4a09d9f496f7cf58f40c779"
 libc = "glibc"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "0828c45739b934e84fede05962ed46d119fbda4501af0995ac3cbc07ebf1d30b"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "103962108c04b86913ee2b491dc2fb1d5d8efa36a0865383881abca3c26255cf"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv6l-linux-gnueabihf.tar.gz"
 [[Libglvnd]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "03ceeedd0a1a015daf3e15b37911082af9cae411"
+git-tree-sha1 = "7fdb2a1dbfaf63c47aec99b5e77a6aadc9d0e52c"
 libc = "musl"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "34b472c2b5a97515d9cac1b9959fa2ab2d77e7de9e7c5e4667a4a75f3b017e02"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "0284b1cf1c551e54522a5293597734c54f8e79f49c4c05f348f88c5ba6d716d4"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv6l-linux-musleabihf.tar.gz"
 [[Libglvnd]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "4942484b5e25b0462c2e74a025a91c20e16bde11"
+git-tree-sha1 = "ace4a1b2a8379468ebec95ba53631168217a0917"
 libc = "glibc"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "a5572114005c4f890fd9dbb9800213200535003ba2ac6673a40dc1f03c98d9c3"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "b5b2fafa353298175c156670c28a9f2f2ffd3e9cfbdf906311b3140c7047f933"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv7l-linux-gnueabihf.tar.gz"
 [[Libglvnd]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "810371eadce9b73339f30f2931b4685dbf962b71"
+git-tree-sha1 = "360add1386b26cec363487f6f842c9b409b1c9e1"
 libc = "musl"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "ba65f9487d6c7a510551dcdd1c58469182aa2b318585d654d087bfa9c9658c59"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "0f34ece5f91be4e96eb4ea6009f8163f8b51c522274b184589657c9b9e95e994"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv7l-linux-musleabihf.tar.gz"
 [[Libglvnd]]
 arch = "i686"
-git-tree-sha1 = "ca87fe66126b4ff436da543318e2495a5bd1a441"
+git-tree-sha1 = "7b29d95efa24d296fba26091306b96fdc969fed2"
 libc = "glibc"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "2fde6de61230fda15a855aa0fadc0ab62d4bec72d0902f4934739d4ebaa58228"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.i686-linux-gnu.tar.gz"
+    sha256 = "5c8850994c3dd4f83c56da6ef642f4a4574c351c2a0bee73237eedcb61e8ce62"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.i686-linux-gnu.tar.gz"
 [[Libglvnd]]
 arch = "i686"
-git-tree-sha1 = "485b6ed6fbbf440d066714d8958c11ad8f98642e"
+git-tree-sha1 = "f15218ce01f7aa6770841c4d28a2698712c69baa"
 libc = "musl"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "6ace40070c9d1bdd08d89bc391f5fbd61ec955531e28659bcdbbb5d79302ad42"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.i686-linux-musl.tar.gz"
+    sha256 = "3ebdc9ab98800ff609074bcfdaaa15d8b818f85d0c93e7dc3ec57be12b2b1989"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.i686-linux-musl.tar.gz"
 [[Libglvnd]]
 arch = "powerpc64le"
-git-tree-sha1 = "c959e5ecd99ac6e118385e5cef38ddf36916b68b"
+git-tree-sha1 = "5330bfd3c1ff8cc4e08687fb1ef8b436783bd651"
 libc = "glibc"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "38964e4c8a3cad690f4350123e17d3efaa2fd435ff8a0f2297b6c422b8f288bc"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "fe5ae91d0a600bdba35c52af30c9d6851981e0df13f938a5996abc98e112d74e"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.powerpc64le-linux-gnu.tar.gz"
 [[Libglvnd]]
 arch = "riscv64"
-git-tree-sha1 = "528db4e328abc202d8272544ce70fb27cc753d1a"
+git-tree-sha1 = "951e4159c7b5b664df12c5a3494dd75d34ce45ba"
 libc = "glibc"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "13bbb15fe53256b2262e4ade3dde43b9edeab3e01565080e345c647eb1f309c8"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.riscv64-linux-gnu.tar.gz"
+    sha256 = "47e0831a064b2c78a1329be1040ec71475bdb62476ef96f45d304152b02fb3c6"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.riscv64-linux-gnu.tar.gz"
 [[Libglvnd]]
 arch = "x86_64"
-git-tree-sha1 = "52d9b3e9e3507f7b2cf723af43d0e7f095e2edc7"
+git-tree-sha1 = "160538b8da1d26d78dbd28eba47509cf3e38e602"
 libc = "glibc"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "6a4b9208a7e532438f86a063dffe0a13b57bfa1e984ee66feceb7e2c40f978fd"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "77868518715a54d1abdfef1ed1959200caa354f104a10b977d5d257a38160ae7"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.x86_64-linux-gnu.tar.gz"
 [[Libglvnd]]
 arch = "x86_64"
-git-tree-sha1 = "869600460221c5287b1473206d7659b91b5f8d48"
+git-tree-sha1 = "e6933590e4fa75a35f00ed619b139052d802058e"
 libc = "musl"
 os = "linux"
 
     [[Libglvnd.download]]
-    sha256 = "5336f784307c722ef13ad12152b765f5f4999a58165a379278333c44d99c054c"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.x86_64-linux-musl.tar.gz"
+    sha256 = "d3d2371f34b1ecb1d626b983e6ee2100437c0b2aabc234048e04d0c700df134f"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.x86_64-linux-musl.tar.gz"
 [[Libglvnd]]
 arch = "x86_64"
-git-tree-sha1 = "6372a27a63bd1c2efb8ef03b6455801500883b13"
+git-tree-sha1 = "93f302fcc4e503efda81a56e9295a65d6592844c"
 os = "freebsd"
 
     [[Libglvnd.download]]
-    sha256 = "9d6bccb1dfa9d2bf52d5962f6463289629f834b9c12355dd2d85a1f6af54cd7a"
-    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.1+1/Libglvnd.v1.7.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "0890c3ae063f3ebcf37f13b2b1acd4a526611a8a2f9491341c20ac1516664f8a"
+    url = "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.x86_64-unknown-freebsd.tar.gz"
